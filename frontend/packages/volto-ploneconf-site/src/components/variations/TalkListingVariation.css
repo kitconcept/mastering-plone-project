@@ -1,0 +1,53 @@
+.talk-listing {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.talk-listing-item {
+  padding: 1rem 0;
+  border-bottom: 1px solid #d9e0e6;
+}
+
+.talk-listing-item > a {
+  display: flex;
+  color: inherit;
+  gap: 1.5rem;
+  text-decoration: none;
+}
+
+.talk-listing-item img {
+  width: 8rem;
+  height: auto;
+  border-radius: 8px;
+}
+
+.talk-listing-body h3 {
+  margin: 0.25rem 0;
+}
+
+.talk-listing .speaker {
+  font-weight: 600;
+}
+
+.talk-listing .audience {
+  display: flex;
+  padding: 0;
+  margin: 0.5rem 0;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.talk-listing .audience li {
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: #e6f1f7;
+}
+
+.talk-listing .audience .audience-advanced {
+  background: #fdf0d5;
+}
+
+.talk-listing .audience .audience-professional {
+  background: #efe4f7;
+}

@@ -1,6 +1,8 @@
 import type { ConfigType } from '@plone/registry';
 import TalkView from '../components/Views/TalkView';
+import type { BlockExtension } from '@plone/types';
 import Sponsors from '../components/Sponsors/Sponsors';
+import TalkListingVariation from '../components/variations/TalkListingVariation';
 
 export default function install(config: ConfigType) {
   // Exercise 1: block chooser settings
@@ -30,6 +32,16 @@ export default function install(config: ConfigType) {
     component: Sponsors,
   });
 
-  // Exercise 6: add the "talks" listing variation
+  // Exercise 6: a "Talks" variation for the listing (and search) block
+  const listing = blocks.listing;
+  listing.variations = [
+    ...(listing.variations as BlockExtension[]),
+    {
+      id: 'talks',
+      title: 'Talks',
+      template: TalkListingVariation,
+    },
+  ];
+
   return config;
 }
