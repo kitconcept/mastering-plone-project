@@ -1,4 +1,5 @@
 import type { ConfigType } from '@plone/registry';
+import TalkView from '../components/Views/TalkView';
 
 export default function install(config: ConfigType) {
   // Exercise 1: block chooser settings
@@ -15,7 +16,12 @@ export default function install(config: ConfigType) {
   blocks.schemaForm.restricted = ({ contentType }) =>
     contentType !== 'Document';
 
-  // Exercise 3: register TalkView in config.views.contentTypesViews
+  // Exercise 3: a view for the talk content type
+  config.views.contentTypesViews = {
+    ...config.views.contentTypesViews,
+    talk: TalkView,
+  };
+
   // Exercise 4: register the Sponsors slot component
   // Exercise 6: add the "talks" listing variation
   return config;

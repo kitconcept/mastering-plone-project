@@ -1,0 +1,55 @@
+.talk-view .type-of-talk {
+  color: #006a9c;
+}
+
+.talk-view .talk-facts {
+  float: right;
+  width: 16rem;
+  padding: 1rem;
+  margin: 0 0 1rem 1.5rem;
+  border: 1px solid #d9e0e6;
+  border-radius: 8px;
+}
+
+.talk-view .talk-facts h2 {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.talk-view .audience {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+  margin: 0;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.talk-view .audience li {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: #e6f1f7;
+}
+
+.talk-view .audience .audience-advanced {
+  background: #fdf0d5;
+}
+
+.talk-view .audience .audience-professional {
+  background: #efe4f7;
+}
+
+.talk-view .speaker {
+  clear: both;
+  padding-top: 1.5rem;
+  border-top: 1px solid #d9e0e6;
+  margin-top: 2rem;
+}
+
+.talk-view .speaker-image {
+  max-width: 10rem;
+  height: auto;
+  float: right;
+  border-radius: 8px;
+}

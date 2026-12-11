@@ -1,0 +1,44 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`renders a talk view with only the required fields 1`] = `
+<div>
+  <div
+    class="view-wrapper talk-view"
+    id="page-document"
+  >
+    <h1
+      class="documentFirstHeading"
+    >
+      <span
+        class="type-of-talk"
+      >
+        Talk
+        : 
+      </span>
+      Security of Plone
+    </h1>
+    <p
+      class="documentDescription"
+    >
+      What makes Plone secure?
+    </p>
+    <aside
+      class="talk-facts"
+    />
+    <div
+      class="talk-details"
+    >
+      <p>
+        some details about this 
+        <strong>
+          talk
+        </strong>
+        .
+      </p>
+    </div>
+    <section
+      class="speaker"
+    />
+  </div>
+</div>
+`;
