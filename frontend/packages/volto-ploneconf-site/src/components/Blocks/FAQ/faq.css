@@ -1,0 +1,19 @@
+.block.faq .faq-item {
+  border-bottom: 1px solid #d9e0e6;
+  padding: 0.75rem 0;
+}
+
+.block.faq summary {
+  color: var(--faq-accent, #006a9c);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.block.faq summary:focus-visible {
+  outline: 2px solid var(--faq-accent, #006a9c);
+  outline-offset: 2px;
+}
+
+.block.faq .faq-answer {
+  padding-top: 0.5rem;
+}

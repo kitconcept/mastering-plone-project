@@ -1,9 +1,10 @@
 import type { ConfigType } from '@plone/registry';
 import installSettings from './config/settings';
+import installBlocks from './config/blocks';
 
 function applyConfig(config: ConfigType) {
   installSettings(config);
-  // Exercise 5: installBlocks(config) from './config/blocks'
+  installBlocks(config);
 
   return config;
 }

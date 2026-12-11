@@ -32,6 +32,7 @@
   "theme": "",
   "dependencies": {
     "@plone/volto-form-block": "^1.0.0-alpha.0",
+    "react-intl": "3.12.1",
     "semantic-ui-react": "2.1.5"
   },
   "peerDependencies": {
