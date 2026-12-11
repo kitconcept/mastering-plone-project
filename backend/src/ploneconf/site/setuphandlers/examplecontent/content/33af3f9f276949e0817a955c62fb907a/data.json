@@ -1,0 +1,64 @@
+{
+  "@id": "/gold-corp",
+  "@type": "sponsor",
+  "UID": "33af3f9f276949e0817a955c62fb907a",
+  "advertisement": null,
+  "allow_discussion": null,
+  "changeNote": "",
+  "contributors": [],
+  "created": "2026-12-11T10:17:26+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-12-11T10:17:26+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "id": "gold-corp",
+  "is_folderish": true,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "level": "gold",
+  "lock": {},
+  "logo": {
+    "blob_path": "33af3f9f276949e0817a955c62fb907a/logo/gold.png",
+    "content-type": "image/png",
+    "filename": "gold.png",
+    "height": 120,
+    "size": 292,
+    "width": 120
+  },
+  "modified": "2026-12-11T10:17:26+00:00",
+  "notes": null,
+  "review_state": "published",
+  "rights": "",
+  "subjects": [],
+  "text": {
+    "content-type": "text/html",
+    "data": "<p>Gold Corp supports the conference.</p>",
+    "encoding": "utf-8"
+  },
+  "title": "Gold Corp",
+  "type_title": "Sponsor",
+  "url": "https://example.com/gold",
+  "version": "current",
+  "versioning_enabled": true,
+  "workflow_history": {
+    "simple_publication_workflow": [
+      {
+        "action": null,
+        "actor": "admin",
+        "comments": "",
+        "review_state": "private",
+        "time": "2026-12-11T10:17:26+00:00"
+      },
+      {
+        "action": "publish",
+        "actor": "admin",
+        "comments": "",
+        "review_state": "published",
+        "time": "2026-12-11T10:17:26+00:00"
+      }
+    ]
+  }
+}

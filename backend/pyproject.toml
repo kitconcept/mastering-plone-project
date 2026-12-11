@@ -63,6 +63,9 @@ target = "plone"
 [tool.uv]
 managed = true
 default-groups = ["test"]
+override-dependencies = [
+    "plone.restapi==10.3.0",
+]
 constraint-dependencies = [
     "AccessControl==7.4",
     "Acquisition==6.2",
@@ -324,7 +327,6 @@ constraint-dependencies = [
     "plone.resource==4.0.0",
     "plone.resourceeditor==5.0.0",
     "plone.rest==6.0.0",
-    "plone.restapi==10.0.4",
     "plone.rfc822==4.0.0",
     "plone.scale==5.1.0",
     "plone.schema==3.0.0",

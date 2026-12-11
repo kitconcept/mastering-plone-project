@@ -1,15 +1,133 @@
 {
   "__version__": "1.0.0",
   "_blob_files_": [
+    "bbea43698f7a4e5b93cdb8819b9d22e5/image/alex-example.png",
+    "4c94571ec8404b7f8025daf8d4157421/image/sam-sample.png",
+    "18faf60fbfa741edad5165450de548a3/image/kim-muster.png",
+    "33af3f9f276949e0817a955c62fb907a/logo/gold.png",
+    "5d91447f1b3049faa5013bb85d351d66/logo/silver.png",
+    "6db2ed35ba3a4fddab5b2dee1d0e5382/logo/bronze.png",
     "a58ccead718140c1baa98d43595fc3e6/image/plone-foundation.png"
   ],
   "_data_files_": [
     "plone_site_root/data.json",
+    "4c94571ec8404b7f8025daf8d4157421/data.json",
+    "6db2ed35ba3a4fddab5b2dee1d0e5382/data.json",
+    "bbea43698f7a4e5b93cdb8819b9d22e5/data.json",
+    "31c23aa251ea4950a4f28817f27bebce/data.json",
+    "33af3f9f276949e0817a955c62fb907a/data.json",
     "a720393b3c0240e5bd27c43fcd2cfd1e/data.json",
-    "a58ccead718140c1baa98d43595fc3e6/data.json"
+    "a58ccead718140c1baa98d43595fc3e6/data.json",
+    "5d91447f1b3049faa5013bb85d351d66/data.json",
+    "18faf60fbfa741edad5165450de548a3/data.json"
   ],
   "default_page": {},
+  "local_permissions": {
+    "18faf60fbfa741edad5165450de548a3": {},
+    "31c23aa251ea4950a4f28817f27bebce": {},
+    "33af3f9f276949e0817a955c62fb907a": {},
+    "4c94571ec8404b7f8025daf8d4157421": {},
+    "5d91447f1b3049faa5013bb85d351d66": {},
+    "6db2ed35ba3a4fddab5b2dee1d0e5382": {},
+    "a58ccead718140c1baa98d43595fc3e6": {},
+    "a720393b3c0240e5bd27c43fcd2cfd1e": {},
+    "bbea43698f7a4e5b93cdb8819b9d22e5": {},
+    "plone_site_root": {
+      "Add portal member": {
+        "acquire": false,
+        "roles": [
+          "Manager",
+          "Site Administrator",
+          "Owner"
+        ]
+      },
+      "Content rules: Manage rules": {
+        "acquire": false,
+        "roles": [
+          "Manager",
+          "Site Administrator"
+        ]
+      },
+      "Set own password": {
+        "acquire": false,
+        "roles": [
+          "Authenticated",
+          "Manager",
+          "Site Administrator"
+        ]
+      },
+      "Set own properties": {
+        "acquire": false,
+        "roles": [
+          "Authenticated",
+          "Manager",
+          "Site Administrator"
+        ]
+      },
+      "Show Toolbar": {
+        "acquire": false,
+        "roles": [
+          "Authenticated"
+        ]
+      },
+      "plone.resource: Export ZIP file": {
+        "acquire": false,
+        "roles": [
+          "Manager"
+        ]
+      },
+      "plone.resourceeditor: Manage Sources": {
+        "acquire": false,
+        "roles": [
+          "Manager",
+          "Site Administrator"
+        ]
+      }
+    }
+  },
   "local_roles": {
+    "18faf60fbfa741edad5165450de548a3": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "31c23aa251ea4950a4f28817f27bebce": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "33af3f9f276949e0817a955c62fb907a": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "4c94571ec8404b7f8025daf8d4157421": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "5d91447f1b3049faa5013bb85d351d66": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "6db2ed35ba3a4fddab5b2dee1d0e5382": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
     "a58ccead718140c1baa98d43595fc3e6": {
       "local_roles": {
         "admin": [
@@ -18,6 +136,13 @@
       }
     },
     "a720393b3c0240e5bd27c43fcd2cfd1e": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "bbea43698f7a4e5b93cdb8819b9d22e5": {
       "local_roles": {
         "admin": [
           "Owner"
@@ -33,8 +158,15 @@
     }
   },
   "ordering": {
+    "18faf60fbfa741edad5165450de548a3": 44,
+    "31c23aa251ea4950a4f28817f27bebce": 48,
+    "33af3f9f276949e0817a955c62fb907a": 45,
+    "4c94571ec8404b7f8025daf8d4157421": 43,
+    "5d91447f1b3049faa5013bb85d351d66": 46,
+    "6db2ed35ba3a4fddab5b2dee1d0e5382": 47,
     "a58ccead718140c1baa98d43595fc3e6": 0,
-    "a720393b3c0240e5bd27c43fcd2cfd1e": 42
+    "a720393b3c0240e5bd27c43fcd2cfd1e": 41,
+    "bbea43698f7a4e5b93cdb8819b9d22e5": 42
   },
   "relations": []
 }

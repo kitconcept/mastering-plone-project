@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "from_attribute": "isReferencing",
+    "from_uuid": "553028d145a64cf5b4171a003963c3f3",
+    "to_uuid": "a58ccead718140c1baa98d43595fc3e6"
+  }
+]

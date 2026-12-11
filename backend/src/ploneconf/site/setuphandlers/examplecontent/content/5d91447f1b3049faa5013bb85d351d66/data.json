@@ -1,0 +1,64 @@
+{
+  "@id": "/silver-ltd",
+  "@type": "sponsor",
+  "UID": "5d91447f1b3049faa5013bb85d351d66",
+  "advertisement": null,
+  "allow_discussion": null,
+  "changeNote": "",
+  "contributors": [],
+  "created": "2026-12-11T10:17:26+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-12-11T10:17:26+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "id": "silver-ltd",
+  "is_folderish": true,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "level": "silver",
+  "lock": {},
+  "logo": {
+    "blob_path": "5d91447f1b3049faa5013bb85d351d66/logo/silver.png",
+    "content-type": "image/png",
+    "filename": "silver.png",
+    "height": 120,
+    "size": 292,
+    "width": 120
+  },
+  "modified": "2026-12-11T10:17:26+00:00",
+  "notes": null,
+  "review_state": "published",
+  "rights": "",
+  "subjects": [],
+  "text": {
+    "content-type": "text/html",
+    "data": "<p>Silver Ltd supports the conference.</p>",
+    "encoding": "utf-8"
+  },
+  "title": "Silver Ltd",
+  "type_title": "Sponsor",
+  "url": "https://example.com/silver",
+  "version": "current",
+  "versioning_enabled": true,
+  "workflow_history": {
+    "simple_publication_workflow": [
+      {
+        "action": null,
+        "actor": "admin",
+        "comments": "",
+        "review_state": "private",
+        "time": "2026-12-11T10:17:26+00:00"
+      },
+      {
+        "action": "publish",
+        "actor": "admin",
+        "comments": "",
+        "review_state": "published",
+        "time": "2026-12-11T10:17:26+00:00"
+      }
+    ]
+  }
+}

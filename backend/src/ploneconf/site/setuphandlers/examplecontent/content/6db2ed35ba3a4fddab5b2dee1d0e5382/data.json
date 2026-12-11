@@ -1,0 +1,64 @@
+{
+  "@id": "/bronze-co",
+  "@type": "sponsor",
+  "UID": "6db2ed35ba3a4fddab5b2dee1d0e5382",
+  "advertisement": null,
+  "allow_discussion": null,
+  "changeNote": "",
+  "contributors": [],
+  "created": "2026-12-11T10:17:26+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-12-11T10:17:26+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "id": "bronze-co",
+  "is_folderish": true,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "level": "bronze",
+  "lock": {},
+  "logo": {
+    "blob_path": "6db2ed35ba3a4fddab5b2dee1d0e5382/logo/bronze.png",
+    "content-type": "image/png",
+    "filename": "bronze.png",
+    "height": 120,
+    "size": 292,
+    "width": 120
+  },
+  "modified": "2026-12-11T10:17:26+00:00",
+  "notes": null,
+  "review_state": "published",
+  "rights": "",
+  "subjects": [],
+  "text": {
+    "content-type": "text/html",
+    "data": "<p>Bronze & Co supports the conference.</p>",
+    "encoding": "utf-8"
+  },
+  "title": "Bronze & Co",
+  "type_title": "Sponsor",
+  "url": "https://example.com/bronze",
+  "version": "current",
+  "versioning_enabled": true,
+  "workflow_history": {
+    "simple_publication_workflow": [
+      {
+        "action": null,
+        "actor": "admin",
+        "comments": "",
+        "review_state": "private",
+        "time": "2026-12-11T10:17:26+00:00"
+      },
+      {
+        "action": "publish",
+        "actor": "admin",
+        "comments": "",
+        "review_state": "published",
+        "time": "2026-12-11T10:17:26+00:00"
+      }
+    ]
+  }
+}

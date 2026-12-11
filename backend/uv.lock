@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.13"
 
 [manifest]
@@ -211,7 +211,6 @@ constraints = [
     { name = "plone-resource", specifier = "==4.0.0" },
     { name = "plone-resourceeditor", specifier = "==5.0.0" },
     { name = "plone-rest", specifier = "==6.0.0" },
-    { name = "plone-restapi", specifier = "==10.0.4" },
     { name = "plone-rfc822", specifier = "==4.0.0" },
     { name = "plone-scale", specifier = "==5.1.0" },
     { name = "plone-schema", specifier = "==3.0.0" },
@@ -451,6 +450,7 @@ constraints = [
     { name = "zope2", specifier = "==4.0" },
     { name = "zopeundo", specifier = "==6.1" },
 ]
+overrides = [{ name = "plone-restapi", specifier = "==10.3.0" }]
 
 [[package]]
 name = "accesscontrol"
@@ -752,21 +752,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/c7/0e/7fa0ef50764b67090eca4114772a2abf8b6148198475e54c660b97caeee6/click-8.5.0.tar.gz", hash = "sha256:ba0d2089de75ea0310e2dde03160e6ca10009947fb95a182f9b54021bb272e34", size = 382235, upload-time = "2026-08-26T13:33:14.56Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/58/50/6c0d534c5f134586a8e1ba4e330569e32f057e33372ae556463212fb4cd3/click-8.5.0-py3-none-any.whl", hash = "sha256:255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360", size = 125251, upload-time = "2026-08-26T13:33:12.928Z" },
-]
-
-[[package]]
-name = "collective-mockmailhost"
-version = "4.0.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "products-cmfcore" },
-    { name = "products-genericsetup" },
-    { name = "products-mailhost" },
-    { name = "zope" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/2a/2d/4f0b51f9859cbba26e7487cd302d3fd04b07cd8fcbd7d0d77f4a076846a5/collective_mockmailhost-4.0.0.tar.gz", hash = "sha256:aebe8652ed57bfbf57aac589c9c4b20941625fb27b70217f156b45395147c3f9", size = 23149, upload-time = "2026-05-18T13:23:13.252Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/87/02/696f8aec32c3402ca161fd58b67fe78ddd5e8abed5880b40b9a494e50d12/collective_mockmailhost-4.0.0-py3-none-any.whl", hash = "sha256:ea857d1859ebb700b22fc5a4003529533c5121b66d153a96c703ab3580618fba", size = 11919, upload-time = "2026-05-18T13:23:11.689Z" },
 ]
 
 [[package]]
@@ -1880,17 +1865,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/1c/ca/635550fa0337e1894c5e3f740335b23ee6bc78ed04286ac2828e4958751b/plone_app_contenttypes-5.0.1-py3-none-any.whl", hash = "sha256:bd9cda3406c2f0c5fd5acf7a1142bad4faa002932802f5af6835bf06029bf31d", size = 152657, upload-time = "2026-06-23T12:37:49.736Z" },
 ]
 
-[package.optional-dependencies]
-test = [
-    { name = "lxml" },
-    { name = "plone-app-robotframework", extra = ["debug"] },
-    { name = "plone-app-testing", extra = ["robot"] },
-    { name = "plone-browserlayer" },
-    { name = "plone-testing" },
-    { name = "plone-uuid" },
-    { name = "robotsuite" },
-]
-
 [[package]]
 name = "plone-app-customerize"
 version = "3.0.1"
@@ -1953,52 +1927,6 @@ relations = [
     { name = "plone-app-intid" },
     { name = "plone-app-relationfield" },
     { name = "z3c-relationfield" },
-]
-
-[[package]]
-name = "plone-app-discussion"
-version = "6.0.1"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "plone-app-event" },
-    { name = "plone-app-layout" },
-    { name = "plone-app-registry" },
-    { name = "plone-app-uuid" },
-    { name = "plone-autoform" },
-    { name = "plone-base" },
-    { name = "plone-behavior" },
-    { name = "plone-indexer" },
-    { name = "plone-registry" },
-    { name = "plone-resource" },
-    { name = "plone-supermodel" },
-    { name = "plone-uuid" },
-    { name = "plone-z3cform" },
-    { name = "products-genericsetup" },
-    { name = "products-statusmessages" },
-    { name = "products-zcatalog" },
-    { name = "z3c-form" },
-    { name = "zope" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/32/44/6a890553c88d1d582479397000acd313a3141439057bb172b8b544d0ae96/plone_app_discussion-6.0.1.tar.gz", hash = "sha256:226ee2838d2df06c975125a13955afc6092db49d0e409edd0ea55630ffaa0caf", size = 151877, upload-time = "2026-07-27T10:46:18.783Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/07/cb/07138a5605de900c6853ca15a41c8f72b5b958e35d6c21125d73aef39c80/plone_app_discussion-6.0.1-py3-none-any.whl", hash = "sha256:c79006fbc5d79e2371504e7217da971756417e8d7cb4db1765eb4dd71cd472d9", size = 136130, upload-time = "2026-07-27T10:46:17.142Z" },
-]
-
-[package.optional-dependencies]
-test = [
-    { name = "plone-app-contentrules" },
-    { name = "plone-app-contenttypes", extra = ["test"] },
-    { name = "plone-app-robotframework" },
-    { name = "plone-app-testing" },
-    { name = "plone-app-vocabularies" },
-    { name = "plone-contentrules" },
-    { name = "plone-dexterity" },
-    { name = "plone-protect" },
-    { name = "plone-stringinterp" },
-    { name = "plone-testing" },
-    { name = "products-mailhost" },
-    { name = "python-dateutil" },
-    { name = "robotsuite" },
 ]
 
 [[package]]
@@ -2079,36 +2007,6 @@ wheels = [
 ]
 
 [[package]]
-name = "plone-app-iterate"
-version = "7.0.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "acquisition" },
-    { name = "datetime" },
-    { name = "plone-app-layout" },
-    { name = "plone-app-relationfield" },
-    { name = "plone-base" },
-    { name = "plone-dexterity" },
-    { name = "plone-indexer" },
-    { name = "plone-locking" },
-    { name = "plone-memoize" },
-    { name = "plone-registry" },
-    { name = "products-cmfeditions" },
-    { name = "products-cmfplacefulworkflow" },
-    { name = "products-dcworkflow" },
-    { name = "products-genericsetup" },
-    { name = "products-statusmessages" },
-    { name = "z3c-relationfield" },
-    { name = "zc-relation" },
-    { name = "zope" },
-    { name = "zope-intid" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/e5/a9/efe3130320fac27cd051380316cb52479a4e5084249093f51e6471904188/plone_app_iterate-7.0.0.tar.gz", hash = "sha256:0d41f8dd95e10c95b0324416290ce8d6e7293509821cad61fe97d5a7c72433a4", size = 61607, upload-time = "2026-05-14T21:38:36.772Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/b5/17/c92353742db001d02943fc4409959619b3a6c794ee26c085dee7ce25378a/plone_app_iterate-7.0.0-py3-none-any.whl", hash = "sha256:435ffa26ea491ea836f1799cb21502660d5e87afe80fd51c74a56f9afce2979e", size = 69128, upload-time = "2026-05-14T21:38:34.878Z" },
-]
-
-[[package]]
 name = "plone-app-layout"
 version = "6.0.2"
 source = { registry = "https://pypi.org/simple" }
@@ -2186,53 +2084,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/f3/ee/89560fbdae16377bb564378f4f003003edc523b1a8952bb57fbe228f8a6b/plone_app_lockingbehavior-3.0.0.tar.gz", hash = "sha256:caf961a5a91c8e98fc034706d4669a47cf6e6b961808a2d261de499422bd04e6", size = 15094, upload-time = "2026-05-16T17:48:09.914Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/8e/27/69e588ebced2ff738ae6d353e5a0be8da8cf91004d2b100346792bbdf4b5/plone_app_lockingbehavior-3.0.0-py3-none-any.whl", hash = "sha256:d418474c7601b9e5e9a61c57b457b7a7a5b3a919caf972db50bda4adcdfdd2af", size = 7280, upload-time = "2026-05-16T17:48:07.212Z" },
-]
-
-[[package]]
-name = "plone-app-multilingual"
-version = "9.0.2"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "btrees" },
-    { name = "plone-app-content" },
-    { name = "plone-app-contentmenu" },
-    { name = "plone-app-dexterity" },
-    { name = "plone-app-event" },
-    { name = "plone-app-i18n" },
-    { name = "plone-app-layout" },
-    { name = "plone-app-querystring" },
-    { name = "plone-app-registry" },
-    { name = "plone-app-uuid" },
-    { name = "plone-app-z3cform" },
-    { name = "plone-autoform" },
-    { name = "plone-base" },
-    { name = "plone-behavior" },
-    { name = "plone-dexterity" },
-    { name = "plone-i18n" },
-    { name = "plone-indexer" },
-    { name = "plone-locking" },
-    { name = "plone-memoize" },
-    { name = "plone-protect" },
-    { name = "plone-registry" },
-    { name = "plone-schemaeditor" },
-    { name = "plone-supermodel" },
-    { name = "plone-uuid" },
-    { name = "plone-z3cform" },
-    { name = "products-cmfcore" },
-    { name = "products-cmfplone" },
-    { name = "products-genericsetup" },
-    { name = "products-statusmessages" },
-    { name = "z3c-form" },
-    { name = "z3c-relationfield" },
-    { name = "zc-relation" },
-    { name = "zope" },
-    { name = "zope-browsermenu" },
-    { name = "zope-intid" },
-    { name = "zope-pagetemplate" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/83/5b/c5b2d9bfc849c254a1bc010564ba9ff19c37d02e5e4e9c2b2adb0835c701/plone_app_multilingual-9.0.2.tar.gz", hash = "sha256:21fd9121b0e90d057b857dabb0a4551ed67556cc01c7d96c8079f8fc0c9fde59", size = 777264, upload-time = "2026-08-21T21:39:50.389Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/bb/ce/6df2b289eee7c51722d0d511a35fe01334a8fb0e63ee7feb0e59a2b61f4b/plone_app_multilingual-9.0.2-py3-none-any.whl", hash = "sha256:bce79ab36bcb17968ac1b21507b637440278376d032801e7e0dad8c20cd28937", size = 241423, upload-time = "2026-08-21T21:39:48.603Z" },
 ]
 
 [[package]]
@@ -2408,11 +2259,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/28/d0/481891badbbfd9c9f783c10ee47e8a50a718389e8283729845284b55ccc9/plone_app_robotframework-3.0.0-py3-none-any.whl", hash = "sha256:607a4309cacce855b3c46c500231c9008b40b343ea9d9407015ebc2e8144f34e", size = 132760, upload-time = "2026-05-16T17:53:26.865Z" },
 ]
 
-[package.optional-dependencies]
-debug = [
-    { name = "robotframework-debuglibrary" },
-]
-
 [[package]]
 name = "plone-app-testing"
 version = "8.0.2"
@@ -2438,14 +2284,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/b0/46/7604f72ab56ab5e3d1e245158f2768b7724581aa2f8841f429880e1ff79e/plone_app_testing-8.0.2.tar.gz", hash = "sha256:9630c1985e5664042ff14557f98788c18dbe41004810492f29da3f2e64be620d", size = 113012, upload-time = "2026-07-27T10:49:57.411Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/fc/39/d7432f4ebf9d05dd03b3775539b1eac425d5f06046e3e087ac90919a4537/plone_app_testing-8.0.2-py3-none-any.whl", hash = "sha256:5edb40c942fedb9a1cc9e4099620c351cc8b5963e6fd48f146411c8fb985a56e", size = 50269, upload-time = "2026-07-27T10:49:56.026Z" },
-]
-
-[package.optional-dependencies]
-robot = [
-    { name = "decorator" },
-    { name = "robotframework-selenium2library" },
-    { name = "robotsuite" },
-    { name = "selenium" },
 ]
 
 [[package]]
@@ -3281,7 +3119,7 @@ wheels = [
 
 [[package]]
 name = "plone-restapi"
-version = "10.0.4"
+version = "10.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
@@ -3296,24 +3134,9 @@ dependencies = [
     { name = "pytz" },
     { name = "zope" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2b/c5/3afc1cdc1b59ddbb94946b140f82195f38d0f9d2b19551053a73cea37de2/plone_restapi-10.0.4.tar.gz", hash = "sha256:8185f685f209dd4e1f341948d452b8a2edf3b818abebd6e8ab84d4e3d5dc1899", size = 2999401, upload-time = "2026-08-31T14:31:22.978Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/07/5b/0f6ce49b625fca0d7b94f4fbf4b2e9ab247db6338180f64b7997daf441d7/plone_restapi-10.3.0.tar.gz", hash = "sha256:1242bd1420edfef6d7503ecba4e54cc12640a8609c64a679856f5235c427929c", size = 3021880, upload-time = "2026-11-16T21:47:01.41Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a2/06/5bb35a0423fb062a85317cbbd2484ac5c020b3e030496a4508b842120980/plone_restapi-10.0.4-py3-none-any.whl", hash = "sha256:2d259eb8c20c36179216fa55fdf16e4690facc483b00021fef0e578e3def588f", size = 3113745, upload-time = "2026-08-31T14:31:19.615Z" },
-]
-
-[package.optional-dependencies]
-test = [
-    { name = "collective-mockmailhost" },
-    { name = "plone-app-caching" },
-    { name = "plone-app-contenttypes", extra = ["test"] },
-    { name = "plone-app-discussion", extra = ["test"] },
-    { name = "plone-app-iterate" },
-    { name = "plone-app-multilingual" },
-    { name = "plone-app-testing" },
-    { name = "plone-app-upgrade" },
-    { name = "plone-rest" },
-    { name = "plone-testing" },
-    { name = "requests" },
+    { url = "https://files.pythonhosted.org/packages/60/42/03b3877df1e19e2bea49b79c2ea9f0e107cb8fd20f01a3bb3e48751ae303/plone_restapi-10.3.0-py3-none-any.whl", hash = "sha256:bc66811fab237bc38b10cce8e84079ae4c4d7e0ce5d54e3526d95d9263a22dd3", size = 3129162, upload-time = "2026-11-16T21:46:59.33Z" },
 ]
 
 [[package]]
@@ -3586,6 +3409,7 @@ wheels = [
 [[package]]
 name = "ploneconf-site"
 source = { editable = "." }
+default-groups = ["test"]
 dependencies = [
     { name = "plone-api" },
     { name = "plone-formblock" },
@@ -3605,7 +3429,7 @@ container = [
 test = [
     { name = "horse-with-no-namespace" },
     { name = "plone-app-testing" },
-    { name = "plone-restapi", extra = ["test"] },
+    { name = "plone-restapi" },
     { name = "products-printingmailhost" },
     { name = "pytest" },
     { name = "pytest-cov" },

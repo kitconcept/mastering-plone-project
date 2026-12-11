@@ -1,0 +1,58 @@
+{
+  "@id": "/call-for-talks-is-open",
+  "@type": "News Item",
+  "UID": "31c23aa251ea4950a4f28817f27bebce",
+  "allow_discussion": null,
+  "blocks": {},
+  "blocks_layout": {
+    "items": []
+  },
+  "changeNote": "",
+  "contributors": [],
+  "created": "2026-12-11T10:17:26+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "Used in exercise 2 (shadowing NewsItemView).",
+  "effective": "2026-12-11T10:17:26+00:00",
+  "exclude_from_nav": false,
+  "expires": null,
+  "exportimport.constrains": {},
+  "featured": null,
+  "id": "call-for-talks-is-open",
+  "is_folderish": true,
+  "language": "##DEFAULT##",
+  "layout": "newsitem_view",
+  "lock": {
+    "locked": false,
+    "stealable": true
+  },
+  "modified": "2026-12-11T10:17:26+00:00",
+  "nav_title": null,
+  "preview_caption_link": null,
+  "review_state": "published",
+  "rights": "",
+  "subjects": [],
+  "title": "Call for talks is open",
+  "type_title": "News Item",
+  "version": "current",
+  "versioning_enabled": true,
+  "workflow_history": {
+    "simple_publication_workflow": [
+      {
+        "action": null,
+        "actor": "admin",
+        "comments": "",
+        "review_state": "private",
+        "time": "2026-12-11T10:17:26+00:00"
+      },
+      {
+        "action": "publish",
+        "actor": "admin",
+        "comments": "",
+        "review_state": "published",
+        "time": "2026-12-11T10:17:26+00:00"
+      }
+    ]
+  }
+}
