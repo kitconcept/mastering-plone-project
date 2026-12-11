@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="48" viewBox="0 0 240 48" role="img" aria-label="Ploneconf training logo">
+  <rect width="48" height="48" rx="10" fill="#006a9c"/>
+  <path d="M14 34V14h11a7 7 0 0 1 0 14h-5v6z" fill="#ffffff"/>
+  <text x="60" y="32" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#0f1e2e">Ploneconf 2050</text>
+</svg>
