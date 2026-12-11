@@ -1,0 +1,29 @@
+.sponsors {
+  padding: 2rem 0;
+  border-top: 1px solid #d9e0e6;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.sponsors h3 {
+  text-transform: uppercase;
+}
+
+.sponsors ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.sponsors .sponsor-logo {
+  width: auto;
+  max-height: 80px;
+}
+
+.sponsors .sponsor-level-gold .sponsor-logo {
+  max-height: 120px;
+}

@@ -1,5 +1,6 @@
 import type { ConfigType } from '@plone/registry';
 import TalkView from '../components/Views/TalkView';
+import Sponsors from '../components/Sponsors/Sponsors';
 
 export default function install(config: ConfigType) {
   // Exercise 1: block chooser settings
@@ -22,7 +23,13 @@ export default function install(config: ConfigType) {
     talk: TalkView,
   };
 
-  // Exercise 4: register the Sponsors slot component
+  // Exercise 4: sponsors below the content of every page
+  config.registerSlotComponent({
+    slot: 'belowContent',
+    name: 'sponsors',
+    component: Sponsors,
+  });
+
   // Exercise 6: add the "talks" listing variation
   return config;
 }
